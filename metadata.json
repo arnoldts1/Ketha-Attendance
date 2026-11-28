@@ -1,0 +1,8 @@
+{
+  "name": "Ketha Attendance Official",
+  "description": "RFID \u0026 NFC School Attendance Controller with Google Sheets sync, offline storage, parent alerts, and daily logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
